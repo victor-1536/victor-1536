@@ -72,9 +72,9 @@ Currently exploring **Deep Learning**, stepping into **Competitive Programming**
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victor-1827&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victor-1536&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victor-1827&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victor-1536&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
